@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ato_detect"
+version = "0.1.0"
+description = "Account Takeover (ATO) detection engine: rule-based and ML risk scoring for login events."
+authors = [{ name = "Tanmay Kumar Kallakuri" }]
+requires-python = ">=3.11"
+license = { text = "MIT" }
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+filterwarnings = [
+    # scipy-internal L-BFGS-B disp/iprint deprecation surfaced through sklearn's
+    # LogisticRegression solver; not actionable from this codebase.
+    "ignore:.*L-BFGS-B.*:DeprecationWarning",
+    # matplotlib emits pyparsing deprecation warnings while parsing font configs
+    # when it renders the evaluation curves; third-party, not actionable here.
+    "ignore::DeprecationWarning:matplotlib",
+    "ignore::DeprecationWarning:pyparsing",
+]

@@ -1,0 +1,247 @@
+{
+  "dataset_mode": "synthetic_fixture",
+  "seed": 42,
+  "n_train": 3568,
+  "n_test": 1530,
+  "n_positives_train": 39,
+  "n_positives_test": 16,
+  "scorers": {
+    "rule": {
+      "chosen_threshold": 0.35,
+      "precision": 0.4,
+      "recall": 0.25,
+      "f1": 0.3077,
+      "pr_auc": 0.2401,
+      "roc_auc": 0.8306,
+      "confusion_matrix": {
+        "tp": 4,
+        "fp": 6,
+        "tn": 1508,
+        "fn": 12
+      },
+      "threshold_sweep": [
+        {
+          "threshold": 0.1,
+          "precision": 0.0596,
+          "recall": 0.5625,
+          "flagged": 151,
+          "flagged_rate": 0.0987
+        },
+        {
+          "threshold": 0.2,
+          "precision": 0.1029,
+          "recall": 0.4375,
+          "flagged": 68,
+          "flagged_rate": 0.0444
+        },
+        {
+          "threshold": 0.3,
+          "precision": 0.2632,
+          "recall": 0.3125,
+          "flagged": 19,
+          "flagged_rate": 0.0124
+        },
+        {
+          "threshold": 0.4,
+          "precision": 0.75,
+          "recall": 0.1875,
+          "flagged": 4,
+          "flagged_rate": 0.0026
+        },
+        {
+          "threshold": 0.5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "flagged": 0,
+          "flagged_rate": 0.0
+        },
+        {
+          "threshold": 0.6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "flagged": 0,
+          "flagged_rate": 0.0
+        },
+        {
+          "threshold": 0.7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "flagged": 0,
+          "flagged_rate": 0.0
+        },
+        {
+          "threshold": 0.8,
+          "precision": 0.0,
+          "recall": 0.0,
+          "flagged": 0,
+          "flagged_rate": 0.0
+        },
+        {
+          "threshold": 0.9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "flagged": 0,
+          "flagged_rate": 0.0
+        }
+      ]
+    },
+    "ml_unsupervised": {
+      "chosen_threshold": 0.8,
+      "precision": 0.75,
+      "recall": 0.1875,
+      "f1": 0.3,
+      "pr_auc": 0.2673,
+      "roc_auc": 0.853,
+      "confusion_matrix": {
+        "tp": 3,
+        "fp": 1,
+        "tn": 1513,
+        "fn": 13
+      },
+      "threshold_sweep": [
+        {
+          "threshold": 0.1,
+          "precision": 0.0223,
+          "recall": 0.875,
+          "flagged": 628,
+          "flagged_rate": 0.4105
+        },
+        {
+          "threshold": 0.2,
+          "precision": 0.0327,
+          "recall": 0.8125,
+          "flagged": 397,
+          "flagged_rate": 0.2595
+        },
+        {
+          "threshold": 0.3,
+          "precision": 0.0541,
+          "recall": 0.625,
+          "flagged": 185,
+          "flagged_rate": 0.1209
+        },
+        {
+          "threshold": 0.4,
+          "precision": 0.0761,
+          "recall": 0.4375,
+          "flagged": 92,
+          "flagged_rate": 0.0601
+        },
+        {
+          "threshold": 0.5,
+          "precision": 0.1136,
+          "recall": 0.3125,
+          "flagged": 44,
+          "flagged_rate": 0.0288
+        },
+        {
+          "threshold": 0.6,
+          "precision": 0.16,
+          "recall": 0.25,
+          "flagged": 25,
+          "flagged_rate": 0.0163
+        },
+        {
+          "threshold": 0.7,
+          "precision": 0.3636,
+          "recall": 0.25,
+          "flagged": 11,
+          "flagged_rate": 0.0072
+        },
+        {
+          "threshold": 0.8,
+          "precision": 0.75,
+          "recall": 0.1875,
+          "flagged": 4,
+          "flagged_rate": 0.0026
+        },
+        {
+          "threshold": 0.9,
+          "precision": 1.0,
+          "recall": 0.0625,
+          "flagged": 1,
+          "flagged_rate": 0.0007
+        }
+      ]
+    },
+    "ml_supervised": {
+      "chosen_threshold": 0.85,
+      "precision": 0.4545,
+      "recall": 0.3125,
+      "f1": 0.3704,
+      "pr_auc": 0.328,
+      "roc_auc": 0.8582,
+      "confusion_matrix": {
+        "tp": 5,
+        "fp": 6,
+        "tn": 1508,
+        "fn": 11
+      },
+      "threshold_sweep": [
+        {
+          "threshold": 0.1,
+          "precision": 0.0182,
+          "recall": 0.875,
+          "flagged": 770,
+          "flagged_rate": 0.5033
+        },
+        {
+          "threshold": 0.2,
+          "precision": 0.0376,
+          "recall": 0.8125,
+          "flagged": 346,
+          "flagged_rate": 0.2261
+        },
+        {
+          "threshold": 0.3,
+          "precision": 0.0586,
+          "recall": 0.8125,
+          "flagged": 222,
+          "flagged_rate": 0.1451
+        },
+        {
+          "threshold": 0.4,
+          "precision": 0.0923,
+          "recall": 0.75,
+          "flagged": 130,
+          "flagged_rate": 0.085
+        },
+        {
+          "threshold": 0.5,
+          "precision": 0.1124,
+          "recall": 0.625,
+          "flagged": 89,
+          "flagged_rate": 0.0582
+        },
+        {
+          "threshold": 0.6,
+          "precision": 0.1429,
+          "recall": 0.5,
+          "flagged": 56,
+          "flagged_rate": 0.0366
+        },
+        {
+          "threshold": 0.7,
+          "precision": 0.175,
+          "recall": 0.4375,
+          "flagged": 40,
+          "flagged_rate": 0.0261
+        },
+        {
+          "threshold": 0.8,
+          "precision": 0.3333,
+          "recall": 0.3125,
+          "flagged": 15,
+          "flagged_rate": 0.0098
+        },
+        {
+          "threshold": 0.9,
+          "precision": 0.4444,
+          "recall": 0.25,
+          "flagged": 9,
+          "flagged_rate": 0.0059
+        }
+      ]
+    }
+  }
+}
